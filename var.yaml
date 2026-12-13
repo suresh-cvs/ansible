@@ -1,0 +1,11 @@
+- name: demo on variables
+  hosts: local
+  connection: local
+  vars:
+    course: "Ansible"
+    trainer: "Suresh Babu"
+    duration: 10 hrs
+  tasks:
+  - name: print the variables
+    debug:
+      msg: "Course Name is {{ course }} and Trainer is {{ trainer }} and Duration is {{ duration }}"
