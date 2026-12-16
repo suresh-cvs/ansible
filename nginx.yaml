@@ -1,8 +1,9 @@
 - name: install nginx
   hosts: 172.31.18.97
   become: yes #providing sudo access
+  
   tasks:
-  - name: install nginx
-  package:  #updated
-    name: nginx
-    state: present
+    - name: install nginx
+      package:  #updated
+        name: nginx
+        state: present
