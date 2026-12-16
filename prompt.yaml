@@ -1,7 +1,7 @@
 - name: variable from prompt #to enter variable values dynamically
   hosts: local
   connection: local
-  ansible.builtin.vars_prompt:
+  vars_prompt:
   - name: username
     prompt: Enter Your username
     private: false
