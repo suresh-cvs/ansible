@@ -1,5 +1,5 @@
-- name: install and start nginx
-  hosts: frontend
+- name: install nginx
+  hosts: 172.31.18.97
   become: yes #providing sudo access
   tasks:
   - name: install nginx
