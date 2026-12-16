@@ -7,4 +7,4 @@
   tasks:
   - name: print course info
     debug:
-      msg: "Hi, I am learing {{ course }} course from the {{ trainer }} and the duration is {{ duration }}"
+      msg: "Hi, I am learing {{ course }} course from the trainer called {{ trainer }} and the duration is {{ duration }}"
