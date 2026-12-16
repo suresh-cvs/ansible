@@ -1,0 +1,6 @@
+- name: variable from inventory
+  hosts: frontend
+  tasks:
+  - name: print variables from inventory file
+    debug:
+      msg: "Course Name is {{ course }} and Trainer is {{ trainer }}  and Duration is {{ duration }}"
