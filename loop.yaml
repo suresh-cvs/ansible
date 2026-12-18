@@ -1,0 +1,12 @@
+- name: demo on loops
+  hosts: local
+  connection: local
+  tasks:
+  - name: Print Names
+    debug:
+      msg: "Hi {{ item }}"  # here item is reserved keyword
+    loop:
+    - Suresh
+    - Ramesh
+    - Kishore
+    - Mahesh
